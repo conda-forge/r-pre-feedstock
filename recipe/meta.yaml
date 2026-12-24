@@ -3,7 +3,7 @@
 
 package:
   name: r-pre
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0d4ddb6f1efedbd7d2e0bb4558ec70634eaaffbf259d8a765c071dd900405bec
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
